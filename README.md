@@ -6,6 +6,10 @@ The current build follows Valedorn3D’s development branch. Entries cite a spec
 
 ## Start here
 
+**[Central narrative](Entries/LOR-004.md)** · [House Cassova](Entries/LOR-005.md) · [Imperial timeline](Entries/LOR-008.md) · [Outstanding questions](Entries/LOR-009.md)
+
+Follow [the Great Works](Entries/LOR-006.md) through [the Nine Altars and Nine Seals](Entries/LOR-003.md) to [the choice at Winter’s Vigil](Entries/LOR-007.md). These pages contain story spoilers. [Canon and implementation status](Sources.md#narrative-authority) are tracked separately.
+
 [Quest concepts by Chronicle category](QuestConcepts.md) · Unapproved brainstorming only. The index shows these as Absent and Idea.
 
 - **Player** · [Character creation](Entries/FEA-001.md) · [Starter sword](Entries/ITM-001.md) · [Training Bow](Entries/ITM-003.md)

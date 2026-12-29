@@ -135,7 +135,7 @@ Follow [Chronicle](Entries/FEA-007.md) and [quest tracking](Entries/FEA-008.md) 
 
 [Arduin Cassova](Entries/NPC-001.md) is king during this part of the game. Queen Loralei Cassova (Lora), Prince Theodren Cassova and Princess Emilia Cassova belong to the royal family. Their personalities and biographies remain open. Blood of the Crown could make a later choice about Velastra personally costly through recurring relationships. Preserve Emilia’s own decisions in [The Missing Princess](Entries/QST-029.md).
 
-[Arduin’s history](Entries/LOR-002.md) includes youthful training under all seven Blade Masters. The Dread Baron’s attack on Blackwake helped inspire the Veyrguard. [The maritime pitch](Entries/QST-036.md) leaves the Baron’s present fate open. No separate Veyrguard history page was present in the reviewed wiki.
+[Arduin’s history](Entries/LOR-002.md) includes training in his twenties under all seven Blade Masters. The Dread Baron’s attack on Blackwake helped inspire the Veyrguard. [The maritime pitch](Entries/QST-036.md) leaves the Baron’s present fate open. See [the Veyrguard](Entries/FAC-002.md) and [House Cassova](Entries/LOR-005.md).
 
 ## Class campaigns
 
@@ -143,17 +143,25 @@ Class choice could change relationships, travel, training and a sense of belongi
 
 ### Warrior
 
+The player could learn about [Arduin’s service](Entries/NPC-001.md) from his teachers or successors to their traditions.
+
 [Warrior](Entries/MEC-006.md) · The Path of the Blade spans Veyrdorn and Aurelion. Possible masters are Garrick Stone, Ser Aldric Vane, Roderick the Iron, Caspian Black, Lucien Marrow, Thane Varrick and The Unbroken. Names and assignments remain open. A martial hall could display accomplishments. A duel with [Arduin](#house-cassova) could follow the training.
 
 ### Ranger
+
+[Maelor’s field studies](Entries/NPC-002.md) connect Greenfold, Twilight Forest and the Northwoods. Familiar wildlife and legendary beasts might reveal [Velastra’s growing influence](Entries/LOR-003.md).
 
 [Ranger](Entries/MEC-007.md) · The Great Hunt could pair the player with Oswin Bramblefoot, a cheerful veteran passing on field knowledge. His woodland lodge and the Huntsman’s Compendium are possibilities. Check [Bestiary records](Entries/FEA-009.md) before defining species. Share research between the [Leviathan hunt](Entries/QST-054.md) and [captain’s voyage](Entries/QST-006.md) only if non-Rangers can still take the voyage.
 
 ### Magister
 
+[The Great Works](Entries/LOR-006.md) explain Maelor’s educational legacy and the early careers of [future Votaries](Entries/FAC-001.md).
+
 [Magister](Entries/MEC-008.md) · The Pursuit of the Arcane could visit institutions established by [Maelor Kell](Entries/NPC-002.md) during the Great Works. Future Votaries might first appear as respected instructors. Candidate names are Royal Arcane Academy, Verdant Athenaeum, Obsidian College, Astral Conservatory, Umbral Archive, Lumen Collegium and First Library. Locations, names and disciplines remain unassigned. A personal study and Arcane Grimoire could accompany the journey.
 
 ### Hierophant
+
+Ancestral independence and death could contrast with [Velastra’s compulsion and undead forces](Entries/LOR-007.md). No spiritual connection is established.
 
 [Hierophant](Entries/MEC-009.md) · The Ancestral Path could begin at a forgotten monastery, provisionally the Monastery of the Veil. Ancestors are spiritual predecessors without any required blood relationship. Communion and adventures might awaken dormant glyphs on an Ancestral Tablet. Restoration could gradually make the monastery a class home. Spiritual rules, glyph effects and mastery links remain open.
 
@@ -163,10 +171,10 @@ The owner distinguishes these historical requirements from proposed playable enc
 
 1. Arduin Cassova and [Maelor Kell](Entries/NPC-002.md) were childhood friends. The Great Works inadvertently built a continent-wide magical network supporting [Velastra’s](Entries/LOR-001.md) increasing coherence. She first contacts Maelor **after** the works are complete. He expects a golden age from her manifestation.
 2. By the seventh altar Maelor recognizes manipulation but believes he can control her. His definitive break with Arduin occurs around that altar. Maelor and the [Votaries](Entries/FAC-001.md) become enemies of the realm. Reserve most hostile Votary encounters for high-level play later in the game.
-3. Lumenhold and Winter’s Vigil are the eighth and ninth altar sites respectively. The eventual choice may involve opposing Velastra or accepting her power. The latter route carries hardcore permadeath consequences. Detailed rules remain TBD.
+3. Lumenhold and Winter’s Vigil are the eighth and ninth altar sites respectively. After manifestation the player chooses whether to oppose Velastra or accept her power. Acceptance requires a clear warning before commitment. One death permanently ends that save’s run. Class powers and final encounters remain open.
 4. Velastra cannot be permanently destroyed. Opposition requires banishing her corporeal manifestation and restricting her influence through sealing.
 
-**Continuity questions.** How do the Nine Altars and Nine Seals relate to the earlier [Nine Shrines and Seals](Entries/LOR-003.md) label? Is Twilight Forest the earlier Twilight Woods? How late can unification appear given the older Emperor title? Use Veyrdorn and Yhaogul in current pitches, preserving historical source labels. Keep the later Divided Crown D&D campaign separate. Quest order, levels, cinematics, dialogue, altar encounters and gates remain open.
+**Continuity.** Follow [the main history](Entries/LOR-004.md), [altar order](Entries/LOR-003.md) and [branch requirements](Entries/LOR-007.md). The united empire follows the conflict. [Coronation timing](Entries/LOR-008.md) and the relationship of Twilight Forest to the earlier Twilight Woods remain open. Preserve the separation from Divided Crown. Quest order, levels, cinematics, dialogue, encounters and gates remain concepts.
 
 ## Opening area
 

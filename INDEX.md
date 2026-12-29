@@ -38,6 +38,7 @@ No approved work waiting.
 [Template](Templates/FAC%20Faction.md)
 
 - [FAC-001](Entries/FAC-001.md) Votaries of Velastra · Reference · Playtest Unknown · Design Unknown
+- [FAC-002](Entries/FAC-002.md) Veyrguard and the Defense of Blackwake · Reference · Playtest Unknown · Design Unknown
 
 ## FEA Feature
 
@@ -81,10 +82,15 @@ No approved work waiting.
 
 [Template](Templates/LOR%20Lore.md)
 
-- [LOR-001](Entries/LOR-001.md) Velastra · Reference · Playtest Unknown · Design Unknown
-- [LOR-002](Entries/LOR-002.md) Arduin’s story · Reference · Playtest Unknown · Design Unknown
-- [LOR-003](Entries/LOR-003.md) Nine Shrines and Seals · Reference · Playtest Unknown · Design Unknown
-- [LOR-004](Entries/LOR-004.md) Valedorn and Aurelion · Reference · Playtest Unknown · Design Unknown
+- [LOR-001](Entries/LOR-001.md) Velastra, Mother of Magic · Reference · Playtest Unknown · Design Unknown
+- [LOR-002](Entries/LOR-002.md) Arduin’s story and the founding of Veyrdorn · Reference · Playtest Unknown · Design Unknown
+- [LOR-003](Entries/LOR-003.md) The Nine Altars and the Nine Seals · Reference · Playtest Unknown · Design Unknown
+- [LOR-004](Entries/LOR-004.md) Veyrdorn and Aurelion · Reference · Playtest Unknown · Design Unknown
+- [LOR-005](Entries/LOR-005.md) House Cassova · Reference · Playtest Unknown · Design Unknown
+- [LOR-006](Entries/LOR-006.md) The Great Works and magical institutions · Reference · Playtest Unknown · Design Unknown
+- [LOR-007](Entries/LOR-007.md) The seventh altar and the choice at Winter’s Vigil · Reference · Playtest Unknown · Design Unknown
+- [LOR-008](Entries/LOR-008.md) Imperial chronology and lifespans · Reference · Playtest Unknown · Design Unknown
+- [LOR-009](Entries/LOR-009.md) Outstanding narrative questions · Reference · Playtest Unknown · Design Unknown
 
 ## MEC Mechanic
 
@@ -109,7 +115,7 @@ No approved work waiting.
 
 [Template](Templates/NPC%20Character.md)
 
-- [NPC-001](Entries/NPC-001.md) Emperor Arduin · Reference · Playtest Unknown · Design Unknown
+- [NPC-001](Entries/NPC-001.md) King Arduin Cassova · Reference · Playtest Unknown · Design Unknown
 - [NPC-002](Entries/NPC-002.md) Maelor Kell · Reference · Playtest Unknown · Design Unknown
 - [NPC-003](Entries/NPC-003.md) Scout Rowan · Legacy · Playtest Unknown · Design Unknown
 
