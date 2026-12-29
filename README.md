@@ -6,6 +6,8 @@ The current build follows Valedorn3D’s development branch. Entries cite a spec
 
 ## Start here
 
+[Quest concepts by Chronicle category](QuestConcepts.md) · Unapproved brainstorming only. The index shows these as Absent and Idea.
+
 - **Player** · [Character creation](Entries/FEA-001.md) · [Starter sword](Entries/ITM-001.md) · [Training Bow](Entries/ITM-003.md)
 - **World** · [Greenmere](Entries/LOC-001.md) · [Store](Entries/FEA-004.md) · [Wisps](Entries/FEA-002.md)
 - **Story** · [Velastra](Entries/LOR-001.md) · [Votaries](Entries/FAC-001.md) · [Arduin](Entries/NPC-001.md)

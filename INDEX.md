@@ -120,6 +120,89 @@ No approved work waiting.
 - [QST-001](Entries/QST-001.md) Whispers at the Woodland’s Edge · Legacy · Playtest Unknown · Design Unknown
 - [QST-002](Entries/QST-002.md) Woodland Watch · Legacy · Playtest Unknown · Design Unknown
 - [QST-003](Entries/QST-003.md) Road Patrol · Legacy · Playtest Unknown · Design Unknown
+- [QST-004](Entries/QST-004.md) An Evening of Old Acquaintances · Absent · Playtest Unavailable · Design Idea
+- [QST-005](Entries/QST-005.md) A Jury of Twelve · Absent · Playtest Unavailable · Design Idea
+- [QST-006](Entries/QST-006.md) The Captain's Obsession · Absent · Playtest Unavailable · Design Idea
+- [QST-007](Entries/QST-007.md) Yesterday, Again · Absent · Playtest Unavailable · Design Idea
+- [QST-008](Entries/QST-008.md) A Most Improbable Heist · Absent · Playtest Unavailable · Design Idea
+- [QST-009](Entries/QST-009.md) Words for Another · Absent · Playtest Unavailable · Design Idea
+- [QST-010](Entries/QST-010.md) The Thane's Prophecy · Absent · Playtest Unavailable · Design Idea
+- [QST-011](Entries/QST-011.md) The Finest Robes in Veyrdorn · Absent · Playtest Unavailable · Design Idea
+- [QST-012](Entries/QST-012.md) A Heart of Timber · Absent · Playtest Unavailable · Design Idea
+- [QST-013](Entries/QST-013.md) The Knight of Impossible Valor · Absent · Playtest Unavailable · Design Idea
+- [QST-014](Entries/QST-014.md) The Things We Treasure · Absent · Playtest Unavailable · Design Idea
+- [QST-015](Entries/QST-015.md) A Sanctuary of Wonders · Absent · Playtest Unavailable · Design Idea
+- [QST-016](Entries/QST-016.md) The Perfect Village · Absent · Playtest Unavailable · Design Idea
+- [QST-017](Entries/QST-017.md) Trouble Beneath the Tide · Absent · Playtest Unavailable · Design Idea
+- [QST-018](Entries/QST-018.md) A Rivalry of Wonders · Absent · Playtest Unavailable · Design Idea
+- [QST-019](Entries/QST-019.md) Pride of the Houses · Absent · Playtest Unavailable · Design Idea
+- [QST-020](Entries/QST-020.md) The Long Voyage Home · Absent · Playtest Unavailable · Design Idea
+- [QST-021](Entries/QST-021.md) The Piper's Due · Absent · Playtest Unavailable · Design Idea
+- [QST-022](Entries/QST-022.md) The Hound of the Hollow · Absent · Playtest Unavailable · Design Idea
+- [QST-023](Entries/QST-023.md) A Sword Most Stubborn · Absent · Playtest Unavailable · Design Idea
+- [QST-024](Entries/QST-024.md) An Outlaw's Generosity · Absent · Playtest Unavailable · Design Idea
+- [QST-025](Entries/QST-025.md) The Noble Hunt · Absent · Playtest Unavailable · Design Idea
+- [QST-026](Entries/QST-026.md) A Man of Many Titles · Absent · Playtest Unavailable · Design Idea
+- [QST-027](Entries/QST-027.md) Three Unfortunate Wishes · Absent · Playtest Unavailable · Design Idea
+- [QST-028](Entries/QST-028.md) Between Two Banners · Absent · Playtest Unavailable · Design Idea
+- [QST-029](Entries/QST-029.md) The Missing Princess · Absent · Playtest Unavailable · Design Idea
+- [QST-030](Entries/QST-030.md) A Debt of Gold · Absent · Playtest Unavailable · Design Idea
+- [QST-031](Entries/QST-031.md) The Blackwake Succession · Absent · Playtest Unavailable · Design Idea
+- [QST-032](Entries/QST-032.md) The Scholar's Folly · Absent · Playtest Unavailable · Design Idea
+- [QST-033](Entries/QST-033.md) The Last White Stag · Absent · Playtest Unavailable · Design Idea
+- [QST-034](Entries/QST-034.md) The Price of Allegiance · Absent · Playtest Unavailable · Design Idea
+- [QST-035](Entries/QST-035.md) A Crown of Ashes · Absent · Playtest Unavailable · Design Idea
+- [QST-036](Entries/QST-036.md) The Dread Baron of Yhaogul · Absent · Playtest Unavailable · Design Idea
+- [QST-037](Entries/QST-037.md) A Prince Without a Crown · Absent · Playtest Unavailable · Design Idea
+- [QST-038](Entries/QST-038.md) An Unexpected Invitation · Absent · Playtest Unavailable · Design Idea
+- [QST-039](Entries/QST-039.md) Among Lions and Serpents · Absent · Playtest Unavailable · Design Idea
+- [QST-040](Entries/QST-040.md) The Weight of a Crown · Absent · Playtest Unavailable · Design Idea
+- [QST-041](Entries/QST-041.md) A Kingdom Worth Inheriting · Absent · Playtest Unavailable · Design Idea
+- [QST-042](Entries/QST-042.md) From Many, One · Absent · Playtest Unavailable · Design Idea
+- [QST-043](Entries/QST-043.md) A Blade Without Purpose · Absent · Playtest Unavailable · Design Idea
+- [QST-044](Entries/QST-044.md) Steel Against Steel · Absent · Playtest Unavailable · Design Idea
+- [QST-045](Entries/QST-045.md) The Immovable Wall · Absent · Playtest Unavailable · Design Idea
+- [QST-046](Entries/QST-046.md) The Dishonorable Duelist · Absent · Playtest Unavailable · Design Idea
+- [QST-047](Entries/QST-047.md) A Dance of Blades · Absent · Playtest Unavailable · Design Idea
+- [QST-048](Entries/QST-048.md) Forged in Iron · Absent · Playtest Unavailable · Design Idea
+- [QST-049](Entries/QST-049.md) The Eighth Swordsman · Absent · Playtest Unavailable · Design Idea
+- [QST-050](Entries/QST-050.md) The Old Bristleback · Absent · Playtest Unavailable · Design Idea
+- [QST-051](Entries/QST-051.md) The Silverfang · Absent · Playtest Unavailable · Design Idea
+- [QST-052](Entries/QST-052.md) The Saltback · Absent · Playtest Unavailable · Design Idea
+- [QST-053](Entries/QST-053.md) The Crimson Roc · Absent · Playtest Unavailable · Design Idea
+- [QST-054](Entries/QST-054.md) The Pale Leviathan · Absent · Playtest Unavailable · Design Idea
+- [QST-055](Entries/QST-055.md) The White Stalker · Absent · Playtest Unavailable · Design Idea
+- [QST-056](Entries/QST-056.md) The King of the Wilds · Absent · Playtest Unavailable · Design Idea
+- [QST-057](Entries/QST-057.md) The Tome of Foundations · Absent · Playtest Unavailable · Design Idea
+- [QST-058](Entries/QST-058.md) The Tome of Living Essence · Absent · Playtest Unavailable · Design Idea
+- [QST-059](Entries/QST-059.md) The Tome of Resonance · Absent · Playtest Unavailable · Design Idea
+- [QST-060](Entries/QST-060.md) The Tome of Celestial Motion · Absent · Playtest Unavailable · Design Idea
+- [QST-061](Entries/QST-061.md) The Tome of Forbidden Arts · Absent · Playtest Unavailable · Design Idea
+- [QST-062](Entries/QST-062.md) The Tome of Convergence · Absent · Playtest Unavailable · Design Idea
+- [QST-063](Entries/QST-063.md) The Tome of First Magic · Absent · Playtest Unavailable · Design Idea
+- [QST-064](Entries/QST-064.md) Glyph of Life · Absent · Playtest Unavailable · Design Idea
+- [QST-065](Entries/QST-065.md) Glyph of Passage · Absent · Playtest Unavailable · Design Idea
+- [QST-066](Entries/QST-066.md) Glyph of Resolve · Absent · Playtest Unavailable · Design Idea
+- [QST-067](Entries/QST-067.md) Glyph of Memory · Absent · Playtest Unavailable · Design Idea
+- [QST-068](Entries/QST-068.md) Glyph of Communion · Absent · Playtest Unavailable · Design Idea
+- [QST-069](Entries/QST-069.md) Glyph of Death · Absent · Playtest Unavailable · Design Idea
+- [QST-070](Entries/QST-070.md) Glyph of Eternity · Absent · Playtest Unavailable · Design Idea
+- [QST-071](Entries/QST-071.md) A Grand Magister's Request · Absent · Playtest Unavailable · Design Idea
+- [QST-072](Entries/QST-072.md) The Living Current · Absent · Playtest Unavailable · Design Idea
+- [QST-073](Entries/QST-073.md) An Age of Wonders · Absent · Playtest Unavailable · Design Idea
+- [QST-074](Entries/QST-074.md) Beyond the Known · Absent · Playtest Unavailable · Design Idea
+- [QST-075](Entries/QST-075.md) A Scholar's Doubt · Absent · Playtest Unavailable · Design Idea
+- [QST-076](Entries/QST-076.md) The Gathering · Absent · Playtest Unavailable · Design Idea
+- [QST-077](Entries/QST-077.md) The Severance · Absent · Playtest Unavailable · Design Idea
+- [QST-078](Entries/QST-078.md) What We Leave Behind · Absent · Playtest Unavailable · Design Idea
+- [QST-079](Entries/QST-079.md) More Than Iron · Absent · Playtest Unavailable · Design Idea
+- [QST-080](Entries/QST-080.md) A Remedy for Everything · Absent · Playtest Unavailable · Design Idea
+- [QST-081](Entries/QST-081.md) Beyond the Kitchen Door · Absent · Playtest Unavailable · Design Idea
+- [QST-082](Entries/QST-082.md) The Old Hunter's Trail · Absent · Playtest Unavailable · Design Idea
+- [QST-083](Entries/QST-083.md) One Last Adventure · Absent · Playtest Unavailable · Design Idea
+- [QST-084](Entries/QST-084.md) Threads of the Unseen · Absent · Playtest Unavailable · Design Idea
+- [QST-085](Entries/QST-085.md) A Place Worth Keeping · Absent · Playtest Unavailable · Design Idea
+- [QST-086](Entries/QST-086.md) The Forgotten Bell · Absent · Playtest Unavailable · Design Idea
 
 ## TEC Technical system
 
